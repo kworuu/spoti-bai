@@ -4,6 +4,10 @@ An AI chatbot that judges your music taste. Log in with Spotify or YouTube Music
 
 Built with [Streamlit](https://streamlit.io/). SpotiBai only reads your listening data. It never posts or changes anything on your account.
 
+## Live app
+
+Try it here: **https://spotibai.streamlit.app/**
+
 ## Features
 
 - **Chatty intro**: a typed-out conversation walks you through login and language choice (with a few easter eggs if you say no).
